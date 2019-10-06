@@ -14,4 +14,4 @@
 
 ## Динамическое программирование
 * [Разрез стержня](https://github.com/yordwynn/algorithms-autumn-2019/wiki/rod-cutting) (3 балла)
-* Зайчик
+* [Зайчик](https://github.com/yordwynn/algorithms-autumn-2019/wiki/rabbit) (4 балла)
