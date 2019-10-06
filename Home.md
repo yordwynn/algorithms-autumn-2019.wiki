@@ -1,4 +1,4 @@
 # Лабораторные работы
 1. [Алгоритмы на массивах](https://github.com/yordwynn/algorithms-autumn-2019/wiki/Arrays-algorithms)
 2. [Асимптотическая сложность](https://github.com/yordwynn/algorithms-autumn-2019/wiki/Asymptotic-computational-complexity) (8 баллов)
-3. [Методы построения алгоритмов]()
+3. [Методы построения алгоритмов](https://github.com/yordwynn/algorithms-autumn-2019/wiki/algorithm-developement)
