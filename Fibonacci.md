@@ -11,8 +11,8 @@
         <td>Динамическое программирование</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>t1 ms.</td>
+        <td>t2 ms.</td>
+        <td>t3 ms.</td>
     </tr>
 </table>
