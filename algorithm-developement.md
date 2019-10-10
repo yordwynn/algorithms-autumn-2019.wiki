@@ -17,7 +17,7 @@
 * [Зайчик](https://github.com/yordwynn/algorithms-autumn-2019/wiki/rabbit) (4 балла)
 
 ## Разделяй и властвуй
-* [Покрыть отрезки точками](https://stepik.org/lesson/13238/step/9?unit=3424)
-* [Коды Хаффмана 1](https://stepik.org/lesson/%D0%9A%D0%BE%D0%B4%D1%8B-%D0%A5%D0%B0%D1%84%D1%84%D0%BC%D0%B0%D0%BD%D0%B0-13239/step/5?unit=3425) [Коды Хаффмана 2](https://stepik.org/lesson/%D0%9A%D0%BE%D0%B4%D1%8B-%D0%A5%D0%B0%D1%84%D1%84%D0%BC%D0%B0%D0%BD%D0%B0-13239/step/6?unit=3425)
+* [Покрыть отрезки точками](https://stepik.org/lesson/13238/step/9?unit=3424) (3 балла)
+* [Коды Хаффмана 1](https://stepik.org/lesson/%D0%9A%D0%BE%D0%B4%D1%8B-%D0%A5%D0%B0%D1%84%D1%84%D0%BC%D0%B0%D0%BD%D0%B0-13239/step/5?unit=3425) [Коды Хаффмана 2](https://stepik.org/lesson/%D0%9A%D0%BE%D0%B4%D1%8B-%D0%A5%D0%B0%D1%84%D1%84%D0%BC%D0%B0%D0%BD%D0%B0-13239/step/6?unit=3425) (4 балла)
 
 > Задачи этого раздела дают ссылки на stepik. Там же можно посмотреть разборы задач. Если разборов не достаточно - задавайте вопросы преподавателю.
