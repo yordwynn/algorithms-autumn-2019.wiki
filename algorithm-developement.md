@@ -23,3 +23,5 @@
 > Задачи этого раздела дают ссылки на stepik. Там же можно посмотреть разборы задач. Если разборов не достаточно - задавайте вопросы преподавателю.
 
 ## Разделяй и властвуй
+* [Подмассив с максимальной суммой](https://leetcode.com/problems/maximum-subarray/) (3 балла)
+* [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (4 балла)
