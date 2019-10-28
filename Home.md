@@ -2,7 +2,7 @@
 
 0. [Алгоритмы на массивах](https://github.com/yordwynn/algorithms-autumn-2019/wiki/Arrays-algorithms)
 1. [Асимптотическая сложность](https://github.com/yordwynn/algorithms-autumn-2019/wiki/Asymptotic-computational-complexity) (8 баллов)
-2. [Методы построения алгоритмов](https://github.com/yordwynn/algorithms-autumn-2019/wiki/algorithm-developement) (5-12 баллов)
+2. [Методы построения алгоритмов](https://github.com/yordwynn/algorithms-autumn-2019/wiki/algorithm-developement) (21.10 или 25.10) (12 баллов)
 3. [Списки](https://github.com/yordwynn/algorithms-autumn-2019/wiki/lists) (4.11 или 8.11) (5 баллов)
 4. Стеки, очереди (11.11 или 15.11) (5 баллов)
 5. Алгоритмы поиска (18.11 или 22.11) (5 баллов)
