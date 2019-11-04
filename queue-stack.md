@@ -32,7 +32,7 @@ Describe how you could use a single array to implement three stacks.
 
 ### 2. Stack Min
 
-How would you design a stack which, in addition to push and pop, has a function min which returns the minimum element? Push, pop and min should all operate in 0(1) time.
+How would you design a stack which, in addition to push and pop, has a function min which returns the minimum element? `Push`, `pop` and `min` should all operate in `0(1)` time.
 
 ### 3. Stack of Plates
 
